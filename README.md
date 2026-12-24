@@ -1,2 +1,2 @@
 # thymejam.gay
-this is mostlys a test
+This is the github repo for my website on neocities.
